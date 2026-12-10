@@ -3,7 +3,7 @@
  "package": "pgtask",
  "version": "1.0.0",
  "title": "مكتبة pgtask للغة APL",
- "description": "مكتبة pgtask للغة APL. كلمات عربية للغة APL تلف حزمة pgtask.",
+ "description": "مهام وسير عمل متينة داخل PostgreSQL بأسماء عربية: الدفعات والمعاملات.",
  "entry": "pgtask_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
